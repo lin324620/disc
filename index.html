@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>地球Online · DISC人格趣味测试</title>
+<style>
+*{box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif}
+body{background:#1a1d24;color:#e6e6e6;margin:0;padding:20px;line-height:1.6}
+.container{max-width:800px;margin:0 auto;background:#252a33;padding:30px;border-radius:12px;box-shadow:0 0 15px #0003}
+h1{text-align:center;color:#72ccff;margin-bottom:10px}
+.desc{text-align:center;color:#aaa;margin-bottom:30px}
+.question{margin:20px 0;padding:15px;border-left:4px solid #444;background:#2d323b;border-radius:6px}
+.opt{margin:8px 0}
+button{display:block;margin:30px auto;padding:12px 30px;background:#3498db;border:none;color:#fff;font-size:16px;border-radius:8px;cursor:pointer}
+#result{margin-top:30px;padding:20px;border-radius:8px;display:none;background:#2d323b}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🌍 地球Online · DISC人格趣味测试</h1>
+<p class="desc">凭第一直觉选择，全部答完提交自动查看结果</p >
+
+<div id="quiz">
+<div class="question">
+<p>1. 游戏里临时收到好友组队邀约，你的第一反应是？</p >
+<div class="opt"><label><input type="radio" name="q1" value="D"> A. 快速敲定集合点位与目标，直接开冲不磨蹭</label></div>
+<div class="opt"><label><input type="radio" name="q1" value="I"> B. 来！热闹最重要，主打一个随性快乐</label></div>
+<div class="opt"><label><input type="radio" name="q1" value="S"> C. 先问问队友配置，担心磨合不来，有点纠结</label></div>
+<div class="opt"><label><input type="radio" name="q1" value="C"> D. 先看自身任务排期，评估会不会打乱既定计划</label></div>
+</div>
+
+<div class="question">
+<p>2. 多人副本里大家战术吵成一团，你通常会？</p >
+<div class="opt"><label><input type="radio" name="q2" value="D"> A. 直接拍板最优打法，带队速推副本</label></div>
+<div class="opt"><label><input type="radio" name="q2" value="I"> B. 活跃气氛整活，用轻松方式带动大家想思路</label></div>
+<div class="opt"><label><input type="radio" name="q2" value="S"> C. 倾听每个人的想法，尽量照顾队友情绪</label></div>
+<div class="opt"><label><input type="radio" name="q2" value="C"> D. 分析怪物机制与数据，拿出最优方案再行动</label></div>
+</div>
+
+<div class="question">
+<p>3. 纠结两件装备该换哪一件，你更偏向？</p >
+<div class="opt"><label><input type="radio" name="q3" value="D"> A. 看核心属性与战力，锁定刚需快速拿下</label></div>
+<div class="opt"><label><input type="radio" name="q3" value="I"> B. 看外观特效与手感，帅和有趣优先</label></div>
+<div class="opt"><label><input type="radio" name="q3" value="S"> C. 翻看大量玩家测评，怕踩坑不敢轻易决定</label></div>
+<div class="opt"><label><input type="radio" name="q3" value="C"> D. 逐条对比词条、数值，确认无误再入手</label></div>
+</div>
+
+<div class="question">
+<p>4. 公会活动需要你临时上台发言，你会？</p >
+<div class="opt"><label><input type="radio" name="q4" value="D"> A. 列好核心话术，简洁讲完快速退场</label></div>
+<div class="opt"><label><input type="radio" name="q4" value="I"> B. 准备玩梗段子，希望调动全场氛围</label></div>
+<div class="opt"><label><input type="radio" name="q4" value="S"> C. 内心紧张忐忑，需要队友鼓励才敢开口</label></div>
+<div class="opt"><label><input type="radio" name="q4" value="C"> D. 逐字撰写发言稿，反复打磨细节</label></div>
+</div>
+
+<div class="question">
+<p>5. 野外蹲怪时有人恶意抢点位，你会？</p >
+<div class="opt"><label><input type="radio" name="q5" value="D"> A. 直接上前交涉，态度强硬捍卫点位</label></div>
+<div class="opt"><label><input type="radio" name="q5" value="I"> B. 半开玩笑吐槽，用玩梗化解冲突</label></div>
+<div class="opt"><label><input type="radio" name="q5" value="S"> C. 不愿起争执，默默换个点位忍下不快</label></div>
+<div class="opt"><label><input type="radio" name="q5" value="C"> D. 冷静讲道理，用规则说明对方问题</label></div>
+</div>
+
+<div class="question">
+<p>6. 计划一场跨服自由探索，你更倾向？</p >
+<div class="opt"><label><input type="radio" name="q6" value="D"> A. 规划高效路线，一天打卡完核心地标</label></div>
+<div class="opt"><label><input type="radio" name="q6" value="I"> B. 漫无目的闲逛，随机触发奇遇最快乐</label></div>
+<div class="opt"><label><input type="radio" name="q6" value="S"> C. 节奏放缓轻松游玩，避免高强度赶路</label></div>
+<div class="opt"><label><input type="radio" name="q6" value="C"> D. 提前做满攻略，精确到时间与行进路线</label></div>
+</div>
+
+<div class="question">
+<p>7. 队友在公屏疯狂吐槽游戏体验，你会？</p >
+<div class="opt"><label><input type="radio" name="q7" value="D"> A. 直接给出解决办法，劝对方别内耗</label></div>
+<div class="opt"><label><input type="radio" name="q7" value="I"> B. 陪对方一起吐槽，共情发泄情绪</label></div>
+<div class="opt"><label><input type="radio" name="q7" value="S"> C. 耐心倾听安抚，温柔陪伴对方</label></div>
+<div class="opt"><label><input type="radio" name="q7" value="C"> D. 帮对方梳理问题，分析根源所在</label></div>
+</div>
+
+<div class="question">
+<p>8. 突然接到公会紧急攻坚任务，你会？</p >
+<div class="opt"><label><input type="radio" name="q8" value="D"> A. 立刻上线开干，优先保证任务时效</label></div>
+<div class="opt"><label><input type="radio" name="q8" value="I"> B. 边打边调整打法，靠临场灵感发挥</label></div>
+<div class="opt"><label><input type="radio" name="q8" value="S"> C. 希望老玩家带飞，害怕失误拖后腿</label></div>
+<div class="opt"><label><input type="radio" name="q8" value="C"> D. 先拆解任务步骤，确认细节再动手</label></div>
+</div>
+
+<div class="question">
+<p>9. 团队竞技副本翻车输掉，你的心态是？</p >
+<div class="opt"><label><input type="radio" name="q9" value="D"> A. 不甘心，立刻复盘想再打一把翻盘</label></div>
+<div class="opt"><label><input type="radio" name="q9" value="I"> B. 输赢无所谓，过程好玩尽兴就够</label></div>
+<div class="opt"><label><input type="radio" name="q9" value="S"> C. 有点愧疚，担心自己拖了全队后腿</label></div>
+<div class="opt"><label><input type="radio" name="q9" value="C"> D. 冷静复盘失误点，优化下次打法</label></div>
+</div>
+
+<div class="question">
+<p>10. 刚进新公会，大家对你的初印象更接近？</p >
+<div class="opt"><label><input type="radio" name="q10" value="D"> A. 杀伐果断，执行力强，自带带队气场</label></div>
+<div class="opt"><label><input type="radio" name="q10" value="I"> B. 外向健谈，整活达人，很容易混熟</label></div>
+<div class="opt"><label><input type="radio" name="q10" value="S"> C. 温和佛系，不爱争抢，待人友善</label></div>
+<div class="opt"><label><input type="radio" name="q10" value="C"> D. 严谨较真，注重细节，偏内敛慢热</label></div>
+</div>
+
+<div class="question">
+<p>11. 闲暇刷游戏社区，你更偏爱哪种内容？</p >
+<div class="opt"><label><input type="radio" name="q11" value="D"> A. 速通攻略、战力提升干货帖</label></div>
+<div class="opt"><label><input type="radio" name="q11" value="I"> B. 趣味整活、脑洞剧情、搞笑剪辑</label></div>
+<div class="opt"><label><input type="radio" name="q11" value="S"> C. 治愈风景截图、暖心玩家故事</label></div>
+<div class="opt"><label><input type="radio" name="q11" value="C"> D. 机制深度解析、数值硬核科普</label></div>
+</div>
+
+<div class="question">
+<p>12. 在游戏里做抉择，你最无法忍受？</p >
+<div class="opt"><label><input type="radio" name="q12" value="D"> A. 队友反复犹豫，迟迟定不下行动方案</label></div>
+<div class="opt"><label><input type="radio" name="q12" value="I"> B. 全程枯燥压抑，毫无乐趣和氛围</label></div>
+<div class="opt"><label><input type="radio" name="q12" value="S"> C. 频繁爆发冲突，氛围紧绷让人不适</label></div>
+<div class="opt"><label><input type="radio" name="q12" value="C"> D. 决策草率，漏洞百出细节敷衍</label></div>
+</div>
+
+<button onclick="calc()">提交查看结果</button>
+</div>
+
+<div id="result"></div>
+</div>
+
+<script>
+function calc(){
+const radios = document.querySelectorAll('input[type=radio]:checked');
+if(radios.length!==12){alert('请完成全部题目！');return;}
+let cnt={D:0,I:0,S:0,C:0};
+radios.forEach(r=>cnt[r.value]++);
+let max=Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0];
+let res={
+D:`<h3>🔥支配者D｜开荒领袖</h3><p>目标感拉满，行事果决，追求效率与结果，擅长带队推进任务，缺点是偶尔过于强势急躁。</p >`,
+I:`<h3>✨影响者I｜社交达人</h3><p>乐观外放，感染力强，热衷社交整活，热爱新鲜奇遇，享受群体关注，容易三分钟热度。</p >`,
+S:`<h3>💚稳健者S｜团队奶妈</h3><p>佛系温和，重视羁绊，不喜冲突，擅长包容队友，遇事容易纠结，害怕节奏突变。</p >`,
+C:`<h3>🔍谨慎者C｜硬核攻略师</h3><p>逻辑缜密，追求精准，擅长深挖细节、拆解问题，做事稳妥严谨，容易过度思虑纠结。</p >`
+};
+document.getElementById('result').style.display='block';
+document.getElementById('result').innerHTML=res[max];
+}
+</script>
+</body>
+</html>
